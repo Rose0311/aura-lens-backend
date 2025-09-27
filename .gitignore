@@ -1,0 +1,23 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# Environment variables (sensitive info)
+.env
+
+# Logs and temporary files
+*.log
+*.pid
+*.sock
+
+# Docker files
+*.dockerignore
+
+# OS files
+.DS_Store
+Thumbs.db
